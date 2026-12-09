@@ -1,2 +1,12 @@
+(in progress...)
+
 # PPTX-Video-EDITOR
 PPTX Video EDITOR (Canva MCP support)
+
+PPTX full elements view:
+
+<img width="1883" height="1589" alt="wymarzona klasa-elementy full" src="https://github.com/user-attachments/assets/ba17b84c-3a35-41ad-9470-7074b0b22790" />
+
+PPTX simple montage with transitions view:
+
+<img width="1917" height="1155" alt="wymarzona klasa-uproszczony" src="https://github.com/user-attachments/assets/fe5ab69c-27b5-4278-ac78-8d02e04460b0" />
