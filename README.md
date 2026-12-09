@@ -19,7 +19,5 @@ Transitions PowerPoint TEST:
 
 (Some transitions from PowerPoint are missing—they have been replaced with “FADE” transitions, which appear as black transitions on the timeline)
 
-(brak niektórych przejść z PowerPointa-zamienione na przejścia "FADE", widoczne na osi jako czarne przejścia)
-
 https://github.com/user-attachments/assets/aab085be-285f-4702-b185-7d72ad6d7ee8
 
