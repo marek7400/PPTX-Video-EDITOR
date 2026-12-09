@@ -10,3 +10,8 @@ PPTX full elements view:
 PPTX simple montage with transitions view:
 
 <img width="1917" height="1155" alt="wymarzona klasa-uproszczony" src="https://github.com/user-attachments/assets/fe5ab69c-27b5-4278-ac78-8d02e04460b0" />
+
+Transitions PowerPoint TEST:
+
+https://github.com/user-attachments/assets/aab085be-285f-4702-b185-7d72ad6d7ee8
+
