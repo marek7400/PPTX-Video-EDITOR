@@ -22,9 +22,6 @@ Animations:
 
 https://github.com/user-attachments/assets/d0796ef5-d777-449a-b8de-2b148173eaf0
 
-<img width="1920" height="1154" alt="1en" src="https://github.com/user-attachments/assets/3d39630d-2bbe-40f5-a512-0fbc2ed51564" />
-
-<img width="1917" height="1158" alt="1pl" src="https://github.com/user-attachments/assets/d5906e15-fdd3-483f-9681-767d4f7d2250" />
 
 <img width="1920" height="1160" alt="3" src="https://github.com/user-attachments/assets/abadcf0f-ca53-48ea-b538-e13b0d2e1cab" />
 
