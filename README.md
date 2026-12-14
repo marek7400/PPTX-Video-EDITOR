@@ -17,3 +17,7 @@ Transitions PowerPoint TEST: <br>
 
 https://github.com/user-attachments/assets/aab085be-285f-4702-b185-7d72ad6d7ee8
 
+Animations:
+
+https://github.com/user-attachments/assets/d0796ef5-d777-449a-b8de-2b148173eaf0
+
