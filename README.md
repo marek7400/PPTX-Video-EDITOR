@@ -5,7 +5,8 @@ PPTX Video EDITOR (Canva MCP support)
 
 PPTX full elements view: <br>
 
-<img width="1883" height="1589" alt="wymarzona klasa-elementy full" src="https://github.com/user-attachments/assets/ba17b84c-3a35-41ad-9470-7074b0b22790" /> <br>
+<img width="1920" height="1779" alt="1-2" src="https://github.com/user-attachments/assets/bcec7b7a-eb85-4e0e-a630-eba20499b0b7" />
+ <br>
 
 PPTX simple montage with transitions view: <br>
 
