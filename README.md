@@ -56,8 +56,6 @@ Warstwowy edytor wideo i prezentacji (PyQt6 + FFmpeg) umożliwiający import pli
 7. [Raport zgodności PPTX](#raport-zgodności-pptx-pptx_coveragepy)
 8. [Pliki robocze i repozytorium (`.gitignore`)](#pliki-robocze-i-repozytorium-gitignore)
 9. [Legenda kolorów na osi czasu, synchronizacja trybów i szczegóły techniczne](#legenda-kolorów-na-osi-czasu-synchronizacja-trybów-i-szczegóły-techniczne)
-10. [Kontakt](#kontakt)
-
 
 ---
 
@@ -658,6 +656,8 @@ A layered video and presentation editor (PyQt6 + FFmpeg) that imports **PowerPoi
 > ⚠️ **NOTE!** When loading PPTX files or switching to **2. "Editing / Transitions"** there is a **DELAY – please wait a moment.**  
 > During this time the program renders slide layers (e.g. via Microsoft PowerPoint COM) or flattens layers for the editing preview and detects transitions. Do not close the window until the operation finishes.
 
+<img width="1917" height="1158" alt="image" src="https://github.com/user-attachments/assets/ba095e43-d605-4b52-87ac-ef56c5f6326b" />
+
 ---
 
 ## Table of contents
@@ -670,7 +670,6 @@ A layered video and presentation editor (PyQt6 + FFmpeg) that imports **PowerPoi
 7. [PPTX compatibility report](#pptx-compatibility-report-pptx_coveragepy)
 8. [Working files and repository (`.gitignore`)](#working-files-and-repository-gitignore)
 9. [Timeline colour legend, mode synchronisation and technical details](#timeline-colour-legend-mode-synchronisation-and-technical-details)
-10. [Contact](#contact)
 
 ---
 
